@@ -1,7 +1,8 @@
-nav{
+nav {
     display: flex;
     column-gap: 60em;
 }
+
 nav ul {
     display: flex;
     column-gap: 40px;
@@ -18,15 +19,61 @@ nav ul li {
     display: block;
 }
 
-.left h4{
-  float: left;
-  font-size: 40px;
-  font-weight: bold;
+.left {
+    position: absolute;
+    margin-top: 5em;
+    margin-left: 5em;
 }
 
-.left p{
+.left h4 {
+    float: left;
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.left p {
     font-weight: 30px;
 }
-.right{
-  float: inline-end;
+
+button {
+    background-color: blue;
+    color: white;
+    border-radius: 10px;
+    height: 40px;
+    width: 90px;
+    margin-top: 40px;
+}
+
+.right {
+    float: inline-end;
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.middle {
+    text-align: center;
+    margin-top: 40em;
+    display: flex;
+}
+
+.mid-sub p {
+    float: flex;
+    position: relative;
+    margin-left: 35em;
+    font-weight: 80px;
+    font-size: 20px;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
+
+
+section h4, h3{
+    text-align: center;
+}
+
+.projects{
+
 }
