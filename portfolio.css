@@ -74,6 +74,7 @@ section h4, h3{
     text-align: center;
 }
 
-.projects{
-
+.container2{
+    display: grid;
+    grid-template-columns: auto auto auto;
 }
